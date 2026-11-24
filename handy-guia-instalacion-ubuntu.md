@@ -1,5 +1,7 @@
 # Handy - Guía de instalación en Ubuntu (Wayland/GNOME)
 
+> **Estado (2026-11-24): Handy se descartó y ya no se usa.** El dictado se hace con Voxtype. Esta guía se conserva solo como referencia histórica, sobre todo por la explicación de `dotool` frente a `ydotool` y de `wtype` en GNOME.
+
 Guía práctica para instalar y configurar [**Handy**](https://handy.computer/) (speech-to-text offline con GPU) en **Ubuntu 24.04 con GNOME Wayland**, con soporte completo para caracteres acentuados (español, francés, portugués, etc.).
 
 Basado en experiencia real con AMD Ryzen 7 3700U + Radeon Vega 10.
@@ -156,7 +158,7 @@ GNOME Settings > Keyboard > Keyboard Shortcuts > Custom Shortcuts:
 
 ### Error: “Compositor does not support the virtual keyboard protocol”
 
-**Causa:** `wtype` está instalado y Handy lo intenta usar primero. GNOME Mutter no soporta `wlr-virtual-keyboard`.
+**Causa:** `wtype` está instalado y Handy lo intenta usar primero. GNOME Mutter no soporta `wlr-virtual-keyboard`. Verificado de nuevo el 2026-11-24 en Ubuntu 26.04 (GNOME Shell 50.1, `wtype` 0.4-3build1): la limitación **sigue presente**, no era propia de Ubuntu 24.04.
 
 **Solución:** Desinstalar `wtype`:
 
@@ -227,7 +229,7 @@ Micrófono → VAD (Silero) → Whisper (GPU Vulkan) → Texto
 
 ---
 
-## Handy frente a Voxtype
+## Handy frente a Voxtype (comparativa histórica, Handy descartado)
 
 | Aspecto | Handy | Voxtype |
 |---|---|---|

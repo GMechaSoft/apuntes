@@ -19,7 +19,7 @@ sudo usermod -aG input $USER
 sudo apt install ./voxtype_0.7.1-1_amd64.deb
 
 # Dependencias recomendadas
-sudo apt install wtype wl-clipboard libnotify-bin pipewire-alsa playerctl
+sudo apt install wl-clipboard libnotify-bin pipewire-alsa playerctl
 
 # Dependencias adicionales para salida de texto
 sudo apt install ydotool
@@ -83,7 +83,8 @@ Teclas alternativas: `SCROLLLOCK`, `PAUSE`, `F13`–`F24`.
 ## 5. Orden de drivers de salida
 
 En GNOME, `wtype` no funciona porque el compositor (Mutter) no soporta
-`wlr_virtual_keyboard`. `dotool` requiere la variable de entorno
+`wlr_virtual_keyboard`. Verificado el 2026-11-24 en Ubuntu 26.04 (GNOME Shell 50.1, `wtype` 0.4-3build1): `wtype` sigue fallando con
+`Compositor does not support the virtual keyboard protocol`. `dotool` requiere la variable de entorno
 `DOTOOL_XKB_LAYOUT=latam` para escribir caracteres acentuados (á, é, í, ó, ú, ü, ñ).
 
 ```toml
